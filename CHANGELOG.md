@@ -13,6 +13,38 @@ den ena kunde bli fem månader gammal utan att någon märkte det.
 
 ---
 
+## [2.9.0] — 2026-12-21
+
+### Changed
+
+- **Lägre startvärden i aluminium.** De tidigare värdena kom ur tabeller för
+  industrimaskiner. Matningen är nu 40–55 % lägre för pinnfräsarna och passar
+  även lättare maskiner. Styva maskiner kan gå uppåt i intervallet, som
+  Matningskollen visar.
+
+  | Diameter | Spåntjocklek förr | Nu (intervall) | Matning förr | Nu |
+  |---|---|---|---|---|
+  | 2 mm | 0,066 | 0,030 (0,020–0,040) | 792 mm/min | 360 mm/min |
+  | 3,175 mm | 0,090 | 0,048 (0,030–0,065) | 1080 mm/min | 570 mm/min |
+  | 4 mm | 0,102 | 0,058 (0,040–0,075) | 1224 mm/min | 690 mm/min |
+  | 5 mm | 0,115 | 0,065 (0,045–0,085) | 1150 mm/min | 650 mm/min |
+  | 6 mm | 0,129 | 0,075 (0,050–0,100) | 1290 mm/min | 750 mm/min |
+  | 8 mm | 0,163 | 0,095 (0,065–0,125) | 1630 mm/min | 950 mm/min |
+
+  Matningen gäller 1 skär och 12 000 rpm (2–4 mm) eller 10 000 rpm (5–8 mm).
+  Skärdjupet går från 0,275 till 0,25 × diametern, och hälften av det på
+  hobbymaskin: 0,4 mm för 3,175 mm och 0,75 mm för 6 mm. Kulfräsarna i
+  aluminium följer med.
+- **Lägre matning för V-bitarna.** I hårt trä går 6 mm från 2500 till
+  800 mm/min och 3,175 mm (20°) från 2500 till 500 mm/min, vid 10 000 rpm.
+  Den gamla matningen gav 0,25 mm per varv på en spets som är 0,1–0,2 mm bred.
+  Kör du med högre varvtal höjer du matningen lika mycket: 6 mm i hårt trä blir
+  1440 mm/min vid 18 000 rpm.
+
+Pinnfräsar i trä och plast och övriga verktyg har samma värden som förut.
+
+---
+
 ## [2.8.1] — 2026-11-17
 
 ### Fixed
